@@ -7,7 +7,6 @@ const app = express();
 const PORT = process.env.PORT || 8080;
 
 const LOG_FILE = path.join(__dirname, "log.json");
-app.set("views", __dirname + "/views");
 const DATA_FILE = path.join(__dirname, "data.json");
 
 // Express / EJS setup
